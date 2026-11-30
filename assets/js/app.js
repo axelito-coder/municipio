@@ -278,7 +278,7 @@
     contador.textContent = filtrados.length === 1 ? "Encontramos 1 curso para vos" : "Encontramos " + filtrados.length + " cursos para vos";
     listaCursos.innerHTML = filtrados.length
       ? filtrados.slice(0, mostrados).map(tarjetaCurso).join("")
-      : '<p class="vacio">No encontramos cursos con esos filtros. Probá con otra palabra, destildá “Solo en el Partido de Morón” o tocá “Limpiar filtros”. Si no aparece lo que buscás, escribinos a <a href="mailto:formacionparaeltrabajo@moron.gov.ar">formacionparaeltrabajo@moron.gov.ar</a>.</p>';
+      : '<p class="vacio">No encontramos cursos con esos filtros. Probá con otra palabra, destildá “Solo en el Partido de Morón” o tocá “Limpiar filtros”. Si no aparece lo que buscás, escribinos a <a href="mailto:formacionparaeltrabajo@moron.gob.ar">formacionparaeltrabajo@moron.gob.ar</a>.</p>';
     botonMas.hidden = filtrados.length <= mostrados;
     if (!botonMas.hidden) botonMas.textContent = "Ver más cursos (" + (filtrados.length - mostrados) + " restantes)";
   }
@@ -344,7 +344,7 @@
     }
     if (!html) {
       html = '<p class="vacio">No encontramos nada para “' + esc(q) + "”. Probá con otra palabra, por ejemplo un oficio, una orientación o tu localidad. " +
-        'O escribinos a <a href="mailto:formacionparaeltrabajo@moron.gov.ar">formacionparaeltrabajo@moron.gov.ar</a> y te ayudamos.</p>';
+        'O escribinos a <a href="mailto:formacionparaeltrabajo@moron.gob.ar">formacionparaeltrabajo@moron.gob.ar</a> y te ayudamos.</p>';
     }
     cuerpoResultados.innerHTML = html;
     seccionResultados.hidden = false;

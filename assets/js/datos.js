@@ -135,8 +135,8 @@ window.INSTITUCIONES = [
   { cat: "sup", nombre: "Escuela Municipal de Guardavidas", detalle: "Municipal · Formación profesional en actividades acuáticas", dir: "Santa María de Oro 3530 (Gorki Grana)", loc: "Castelar", tel: "4624-4375 / 4661-0135" },
   { cat: "sup", nombre: "Universidad de Adultos Mayores", detalle: "Municipal · Formación integral para personas mayores", dir: "Arrecifes 974", loc: "Castelar", tel: "4623-8931" },
   { cat: "sup", nombre: "ISFD N° 108 “Manuel Dorrego”", detalle: "Provincial · Profesorados en Educación Inicial, Primaria y Especial", dir: "Casullo 125", loc: "Morón", tel: "4629-7641" },
-  { cat: "sup", nombre: "ISFD N° 176 (articulación con IMES)", detalle: "Provincial · Tecnicaturas superiores en Administración de Pymes, Administración de Recursos Humanos y Ciencias de Datos e Inteligencia Artificial", dir: "Belgrano 357", loc: "Morón", nota: "Ciencias de Datos e Inteligencia Artificial es nueva en el plan 2027 y reemplaza a Internet de las cosas y sistemas embebidos." },
-  { cat: "sup", nombre: "ISFD N° 45 “Julio Cortázar”", detalle: "Provincial · Profesorados: Inicial, Primaria, Lengua, Física, Química, Historia, Geografía, Economía y Gestión", dir: "Fasola 950", loc: "Haedo", tel: "4443-6502 / 4659-7657", nota: "Anexo: Caseros y Directorio" },
+  { cat: "sup", nombre: "ISFT N° 176", detalle: "Provincial · Tecnicaturas superiores en Administración de Pymes, Administración de Recursos Humanos y Ciencias de Datos e Inteligencia Artificial", dir: "Belgrano 357", loc: "Morón", nota: "Ciencias de Datos e Inteligencia Artificial es nueva en el plan 2027 y reemplaza a Internet de las cosas y sistemas embebidos." },
+  { cat: "sup", nombre: "ISFD N° 45 “Julio Cortázar”", detalle: "Provincial · Profesorados: Inicial, Primaria, Lengua, Matemáticas, Física, Química, Historia, Geografía, Economía y Gestión", dir: "Fasola 950", loc: "Haedo", tel: "4443-6502 / 4659-7657", nota: "Anexo: Caseros y Directorio" },
 
   // ── Formación artística ──────────────────────────────────────────────────
   { cat: "art", nombre: "Talleres Municipales de Artes Visuales – Villa Mecenas", detalle: "Municipal", dir: "Torres 618 (altura Vergara al 400)", loc: "Morón", tel: "4483-1410" },
@@ -148,6 +148,8 @@ window.INSTITUCIONES = [
   { cat: "art", nombre: "Escuela Provincial Superior de Teatro", detalle: "Provincial", dir: "San Martín 620", loc: "Morón", tel: "4629-3097" },
 
   // ── Universidades públicas de cercanía ───────────────────────────────────
+  { cat: "uni", nombre: "Universidad Tecnológica Nacional – Facultad Regional Haedo (UTN)", dir: "París 532", loc: "Haedo", web: "www.frh.utn.edu.ar" },
+  { cat: "uni", nombre: "Universidad de Morón", detalle: "Gestión privada", dir: "Machado 854", loc: "Morón", web: "www.unimoron.edu.ar" },
   { cat: "uni", nombre: "Universidad Nacional de Moreno (UNM)", dir: "Av. Bartolomé Mitre 1891", loc: "Moreno", web: "www.unm.edu.ar" },
   { cat: "uni", nombre: "Universidad Nacional de Hurlingham (UNAHUR)", dir: "Teniente Origone 100", loc: "Hurlingham", web: "www.unahur.edu.ar" },
   { cat: "uni", nombre: "Universidad de Buenos Aires (UBA)", dir: "Viamonte 430", loc: "CABA", web: "www.uba.ar/academicos" },
@@ -158,11 +160,9 @@ window.INSTITUCIONES = [
   { cat: "uni", nombre: "Universidad Nacional de Tres de Febrero (UNTREF)", dir: "Valentín Gómez 4828", loc: "Caseros", web: "www.untref.edu.ar" },
   { cat: "uni", nombre: "Universidad Nacional del Oeste (UNO)", dir: "Belgrano 369", loc: "San Antonio de Padua", web: "www.uno.edu.ar", nota: "Otra sede: Perú 577, Merlo" },
   { cat: "uni", nombre: "Universidad Nacional de José C. Paz (UNPAZ)", dir: "Leandro N. Alem 4731", loc: "José C. Paz", web: "www.unpaz.edu.ar" },
-  { cat: "uni", nombre: "Universidad Tecnológica Nacional – Facultad Regional Haedo (UTN)", dir: "París 532", loc: "Haedo", web: "www.frh.utn.edu.ar" },
-  { cat: "uni", nombre: "Universidad de Morón", detalle: "Gestión privada", dir: "Machado 854", loc: "Morón", web: "www.unimoron.edu.ar" },
 
   // ── Sedes municipales y parques industriales ─────────────────────────────
-  { cat: "sede", nombre: "Secretaría de Desarrollo Local, Empleo y Economía Social", dir: "Gral. José de San Martín 471", loc: "Morón", tel: "(011) 4489-7724", mail: "formacionparaeltrabajo@moron.gov.ar" },
+  { cat: "sede", nombre: "Secretaría de Desarrollo Local, Empleo y Economía Social", dir: "Gral. José de San Martín 471", loc: "Morón", tel: "(011) 4489-7724", mail: "formacionparaeltrabajo@moron.gob.ar" },
   { cat: "sede", nombre: "Polo Productivo de la Economía Social", dir: "Mariano Acha 780", loc: "Morón" },
   { cat: "sede", nombre: "Programa FinEs – consultas", detalle: "FinEs Trayecto y FinEs materias pendientes", dir: "García Silva 675", loc: "Morón", mail: "finesmoron@abc.gob.ar" },
   { cat: "sede", nombre: "Parque Industrial La Cantábrica", dir: "Tres Arroyos 329", loc: "Haedo" },

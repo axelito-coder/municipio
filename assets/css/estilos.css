@@ -120,7 +120,7 @@ p { margin: 0 0 1em; }
 /* ── Cabecera ── */
 .cabecera { position: sticky; top: 0; z-index: 50; background: var(--fondo); border-bottom: 1px solid var(--borde); }
 .cabecera__fila { display: flex; align-items: center; gap: 16px; min-height: 68px; }
-.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--texto); margin-right: auto; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--texto); margin-right: auto; min-width: 0; }
 .marca img { width: 44px; height: auto; }
 /* El logo tiene dos versiones: texto gris para fondos claros y gris claro para fondos oscuros */
 .logo--oscuro { display: none; }
@@ -130,14 +130,18 @@ p { margin: 0 0 1em; }
   :root:not([data-tema="claro"]):not([data-contraste="alto"]) .logo--claro { display: none; }
   :root:not([data-tema="claro"]):not([data-contraste="alto"]) .logo--oscuro { display: inline-block; }
 }
-.marca__texto { display: flex; flex-direction: column; line-height: 1.15; }
+.marca__texto { display: flex; flex-direction: column; line-height: 1.15; max-width: 330px; }
 .marca__texto strong { font-size: 1.05rem; }
-.marca__texto span { font-size: .85rem; color: var(--texto-suave); }
-.menu { display: flex; gap: 2px; flex-wrap: wrap; }
-.menu a { text-decoration: none; color: var(--texto); padding: 8px 12px; border-radius: 999px; font-weight: 700; font-size: .95rem; }
+.marca__texto span { font-size: .78rem; line-height: 1.25; color: var(--texto-suave); }
+@media (max-width: 600px) {
+  .marca__texto span { display: none; }
+  .marca__texto strong { font-size: .98rem; }
+}
+.menu { display: flex; gap: 2px; flex-wrap: nowrap; }
+.menu a { text-decoration: none; color: var(--texto); padding: 8px 10px; border-radius: 999px; font-weight: 700; font-size: .92rem; white-space: nowrap; }
 .menu a:hover { background: var(--rojo-suave); color: var(--acento-texto); }
-.menu-boton { display: none; font: inherit; font-weight: 700; background: var(--rojo); color: #fff; border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; }
-@media (max-width: 960px) {
+.menu-boton { display: none; flex-shrink: 0; white-space: nowrap; font: inherit; font-weight: 700; background: var(--rojo); color: #fff; border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+@media (max-width: 1279px) {
   .menu-boton { display: inline-block; }
   .menu { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--fondo); border-bottom: 1px solid var(--borde); flex-direction: column; padding: 8px 16px 16px; box-shadow: var(--sombra); }
   .menu.abierto { display: flex; }
